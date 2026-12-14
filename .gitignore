@@ -1,0 +1,21 @@
+# Applicant data: never commit
+submissions/
+downloaded_documents/
+*.csv
+*.pdf
+*.docx
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.png
+*.jpg
+*.jpeg
+final_ranking.md
+top_*.md
+*Notes by Gemini*.md
+
+# Local settings and caches
+.claude/settings.local.json
+__pycache__/
+.DS_Store
